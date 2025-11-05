@@ -1,6 +1,5 @@
 import { motion } from 'framer-motion';
-import bpiImage from '@assets/giftSection_1762343473537.jpg';
-import bdoImage from '@assets/giftSection2_1762343473538.jpg';
+import paymentQrImage from '@assets/newqr_1762353846999.jpg';
 import ohSnapBgImage from '@assets/prenup5_1762343590785.jpg';
 import giftBgImage from '@assets/prenup6_1762343590786.jpg';
 
@@ -98,38 +97,24 @@ const HashtagGiftsSection = () => {
           </div>
         </motion.div>
 
-        {/* Payment QR Codes Section - Separate */}
+        {/* Payment QR Code Section */}
         <motion.div
-          className="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto px-6 mt-8"
+          className="flex justify-center px-6 mt-8"
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 1.2 }}
         >
           <motion.div
-            className="bg-white rounded-2xl p-6 shadow-xl"
+            className="bg-white rounded-2xl p-6 shadow-xl max-w-md w-full"
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 1.3 }}
           >
             <img 
-              src={bpiImage} 
-              alt="BPI Wedding Account" 
+              src={paymentQrImage} 
+              alt="InstaPay Wedding Account" 
               className="w-full h-auto rounded-lg"
-              data-testid="img-bpi-payment"
-            />
-          </motion.div>
-
-          <motion.div
-            className="bg-white rounded-2xl p-6 shadow-xl"
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 1.5 }}
-          >
-            <img 
-              src={bdoImage} 
-              alt="BDO Wedding Account" 
-              className="w-full h-auto rounded-lg"
-              data-testid="img-bdo-payment"
+              data-testid="img-payment-qr"
             />
           </motion.div>
         </motion.div>
