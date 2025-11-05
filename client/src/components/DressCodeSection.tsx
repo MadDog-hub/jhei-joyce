@@ -112,12 +112,54 @@ const DressCodeSection = () => {
           </motion.div>
         </div>
 
+        {/* Color Palette Recommendation */}
+        <motion.div
+          className="bg-white/5 border border-primary/20 rounded-2xl p-8 max-w-5xl mx-auto mb-8"
+          initial={{ opacity: 0, y: 30 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8, ease: "easeOut", delay: 9.0 }}
+        >
+          <h3 className="text-2xl font-display text-foreground text-center mb-6">Color Palette Recommendation</h3>
+          <p className="text-sm text-foreground/70 text-center mb-8">
+            We recommend these elegant tones to complement our wedding theme
+          </p>
+          
+          <div className="flex flex-wrap justify-center gap-6">
+            {[
+              { name: 'Brown', hex: '#B4947D' },
+              { name: 'Nude Pink', hex: '#E4C9B8' },
+              { name: 'Beige', hex: '#E0D2C7' },
+              { name: 'Pale Silver', hex: '#D2C3BE' },
+              { name: 'Light Grey', hex: '#BEBEBE' }
+            ].map((color, index) => (
+              <motion.div
+                key={color.name}
+                className="flex flex-col items-center gap-3"
+                initial={{ opacity: 0, scale: 0.8 }}
+                animate={{ opacity: 1, scale: 1 }}
+                transition={{ duration: 0.5, delay: 9.2 + (index * 0.1) }}
+                data-testid={`color-${color.name.toLowerCase().replace(' ', '-')}`}
+              >
+                <div 
+                  className="w-20 h-20 rounded-full shadow-lg border-4 border-white/20 hover:scale-110 transition-transform duration-300"
+                  style={{ backgroundColor: color.hex }}
+                  title={color.hex}
+                />
+                <div className="text-center">
+                  <p className="text-sm font-semibold text-foreground">{color.name}</p>
+                  <p className="text-xs text-foreground/60 font-mono">{color.hex}</p>
+                </div>
+              </motion.div>
+            ))}
+          </div>
+        </motion.div>
+
         {/* Additional Guidelines */}
         <motion.div
           className="bg-white/5 border border-primary/20 rounded-2xl p-8 max-w-5xl mx-auto"
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, ease: "easeOut", delay: 9.0 }}
+          transition={{ duration: 0.8, ease: "easeOut", delay: 9.7 }}
         >
           <h3 className="text-2xl font-display text-foreground text-center mb-8">Additional Guidelines</h3>
           
