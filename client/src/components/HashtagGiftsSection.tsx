@@ -87,46 +87,51 @@ const HashtagGiftsSection = () => {
               </h2>
               
               <p 
-                className="text-base md:text-lg text-[#666666] leading-relaxed text-center mb-8"
+                className="text-base md:text-lg text-[#666666] leading-relaxed text-center"
                 data-testid="text-gifts-message"
               >
                 Your presence is the greatest gift we could ever receive.
                 <br /><br />
                 Should you wish to extend your generosity, a token of love and support toward our future together would be deeply appreciated.
               </p>
-
-              {/* Payment QR Codes */}
-              <div className="grid md:grid-cols-2 gap-6 mt-8">
-                <motion.div
-                  className="bg-white rounded-xl p-4 shadow-lg"
-                  initial={{ opacity: 0, y: 20 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.6, delay: 1.3 }}
-                >
-                  <img 
-                    src={bpiImage} 
-                    alt="BPI Wedding Account" 
-                    className="w-full h-auto rounded-lg"
-                    data-testid="img-bpi-payment"
-                  />
-                </motion.div>
-
-                <motion.div
-                  className="bg-white rounded-xl p-4 shadow-lg"
-                  initial={{ opacity: 0, y: 20 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.6, delay: 1.5 }}
-                >
-                  <img 
-                    src={bdoImage} 
-                    alt="BDO Wedding Account" 
-                    className="w-full h-auto rounded-lg"
-                    data-testid="img-bdo-payment"
-                  />
-                </motion.div>
-              </div>
             </motion.div>
           </div>
+        </motion.div>
+
+        {/* Payment QR Codes Section - Separate */}
+        <motion.div
+          className="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto px-6 mt-8"
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, delay: 1.2 }}
+        >
+          <motion.div
+            className="bg-white rounded-2xl p-6 shadow-xl"
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6, delay: 1.3 }}
+          >
+            <img 
+              src={bpiImage} 
+              alt="BPI Wedding Account" 
+              className="w-full h-auto rounded-lg"
+              data-testid="img-bpi-payment"
+            />
+          </motion.div>
+
+          <motion.div
+            className="bg-white rounded-2xl p-6 shadow-xl"
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6, delay: 1.5 }}
+          >
+            <img 
+              src={bdoImage} 
+              alt="BDO Wedding Account" 
+              className="w-full h-auto rounded-lg"
+              data-testid="img-bdo-payment"
+            />
+          </motion.div>
         </motion.div>
       </div>
     </motion.section>
