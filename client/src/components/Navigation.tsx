@@ -16,8 +16,8 @@ const Navigation = () => {
     { name: 'Our Commitment', href: '#story' },
     { name: 'Timeline', href: '#timeline' },
     { name: 'Venue', href: '#venue' },
-    { name: 'Entourage', href: '#entourage' },
     { name: 'Dress Code', href: '#dresscode' },
+    { name: 'Hashtag & Gifts', href: '#hashtag-gifts' },
     { name: 'Prenup Photos', href: '#prenup-photos' },
     { name: 'RSVP', href: '#rsvp' }
   ];

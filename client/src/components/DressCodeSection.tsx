@@ -77,7 +77,7 @@ const DressCodeSection = () => {
         >
           <h3 className="text-2xl font-display text-foreground text-center mb-6">Color Palette Recommendation</h3>
           <p className="text-sm text-foreground/70 text-center mb-8">
-            We recommend these elegant tones to complement our wedding theme
+            We require these elegant tones to complement our wedding theme
           </p>
           
           <div className="flex flex-wrap justify-center gap-6">
