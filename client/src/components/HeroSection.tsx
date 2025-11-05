@@ -25,7 +25,7 @@ const HeroSection = () => {
             {animationsEnabled ? (
               <TypeAnimation
                 sequence={[
-                  'JHEI AFABLE\n&\nJOYCE ESTANQUE',
+                  'JHEI & JOYCE',
                   () => {
                     setShowElements(true);
                   }
@@ -48,11 +48,7 @@ const HeroSection = () => {
                 }}
                 className="typewriter-text"
               >
-                JHEI AFABLE
-                <br />
-                &
-                <br />
-                JOYCE ESTANQUE
+                JHEI & JOYCE
               </span>
             )}
           </h1>

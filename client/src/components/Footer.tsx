@@ -20,9 +20,7 @@ const Footer = () => {
           {/* Couple Names */}
           <div className="mb-4">
             <h2 className="text-3xl sm:text-4xl mb-3 text-foreground" style={{ fontFamily: 'Boska, serif', fontWeight: 300 }}>
-              Jhei Afable
-              <span className="text-primary mx-3">&</span>
-              Joyce Estanque
+              Jhei & Joyce
             </h2>
             <p className="text-foreground/80 text-base">Soiree Events Place</p>
           </div>
@@ -45,7 +43,7 @@ const Footer = () => {
           <div className="mt-8">
             <p className="text-foreground/80 text-sm mb-2">With love and gratitude,</p>
             <p className="text-foreground text-lg" style={{ fontFamily: 'Boska, serif', fontWeight: 300 }}>
-              Jhei Afable & Joyce Estanque
+              Jhei & Joyce
             </p>
           </div>
         </motion.div>
