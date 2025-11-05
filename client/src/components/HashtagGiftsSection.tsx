@@ -1,5 +1,7 @@
 import { motion } from 'framer-motion';
 import { Camera, Gift } from 'lucide-react';
+import bpiImage from '@assets/giftSection_1762343473537.jpg';
+import bdoImage from '@assets/giftSection2_1762343473538.jpg';
 
 const HashtagGiftsSection = () => {
   return (
@@ -98,7 +100,7 @@ const HashtagGiftsSection = () => {
             transition={{ duration: 0.6, delay: 1.1 }}
           >
             <p 
-              className="text-lg text-foreground leading-relaxed"
+              className="text-lg text-foreground leading-relaxed mb-8"
               data-testid="text-gifts-message"
             >
               With all that we have, we've been truly blessed.
@@ -109,6 +111,36 @@ const HashtagGiftsSection = () => {
               <br />
               Monetary gift is one we suggest.
             </p>
+
+            <div className="grid md:grid-cols-2 gap-6 mt-8">
+              <motion.div
+                className="bg-white rounded-xl p-4 shadow-lg"
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.6, delay: 1.3 }}
+              >
+                <img 
+                  src={bpiImage} 
+                  alt="BPI Wedding Account" 
+                  className="w-full h-auto rounded-lg"
+                  data-testid="img-bpi-payment"
+                />
+              </motion.div>
+
+              <motion.div
+                className="bg-white rounded-xl p-4 shadow-lg"
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.6, delay: 1.5 }}
+              >
+                <img 
+                  src={bdoImage} 
+                  alt="BDO Wedding Account" 
+                  className="w-full h-auto rounded-lg"
+                  data-testid="img-bdo-payment"
+                />
+              </motion.div>
+            </div>
           </motion.div>
         </motion.div>
       </div>
