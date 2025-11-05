@@ -8,7 +8,7 @@ const HashtagGiftsSection = () => {
   return (
     <motion.section 
       id="hashtag-gifts" 
-      className="py-16 px-4 relative overflow-hidden bg-white dark:bg-[#1a1a1a]"
+      className="section-pastel-blue py-16 px-4 relative overflow-hidden"
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       transition={{ duration: 1, delay: 0.3 }}
