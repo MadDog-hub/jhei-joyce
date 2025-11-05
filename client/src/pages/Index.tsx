@@ -14,7 +14,6 @@ import ScrollTriggeredTimeline from '@/components/ScrollTriggeredTimeline';
 import VenueSection from '@/components/VenueSection';
 import DressCodeSection from '@/components/DressCodeSection';
 import HashtagGiftsSection from '@/components/HashtagGiftsSection';
-import EntourageSection from '@/components/EntourageSection';
 import RSVPSection from '@/components/RSVPSection';
 import MemorableMomentsSection from '@/components/MemorableMomentsSection';
 import FAQSection from '@/components/FAQSection';
@@ -122,7 +121,6 @@ const Index = () => {
           <HashtagGiftsSection />
           <RSVPSection />
           <MemorableMomentsSection />
-          <EntourageSection />
           <CoverSection
             imageUrl={cover3Image}
             alt="Andrei & Sam Wedding Cover Image 3"

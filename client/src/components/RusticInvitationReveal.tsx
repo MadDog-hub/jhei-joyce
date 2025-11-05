@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion';
-import prenup1 from '@assets/hero-section_1762335182963.jpg';
-import prenup2 from '@assets/prenup4_1762335182964.jpg';
-import prenup3 from '@assets/prenup10_1762335182968.jpg';
+import prenup1 from '@assets/groomm_1762335551902.jpg';
+import prenup2 from '@assets/couple_1762335544511.jpg';
+import prenup3 from '@assets/bride_1762335540308.jpg';
 import monogram from '../assets/I&R-monogram.png';
 
 import MONOGRAM_removebg_preview from "@assets/MONOGRAM-removebg-preview.png";
@@ -12,9 +12,9 @@ interface RusticInvitationRevealProps {
 
 const RusticInvitationReveal = ({ animationsEnabled }: RusticInvitationRevealProps) => {
   const polaroids = [
-    { src: prenup1, alt: 'Soulmates', rotation: -8 },
-    { src: prenup2, alt: 'Forever', rotation: 2 },
-    { src: prenup3, alt: 'Beloved', rotation: -5 }
+    { src: prenup1, alt: 'Groom', rotation: -8 },
+    { src: prenup2, alt: 'Couple', rotation: 2 },
+    { src: prenup3, alt: 'Bride', rotation: -5 }
   ];
 
   return (

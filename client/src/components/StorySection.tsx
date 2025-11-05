@@ -6,8 +6,8 @@ import { useAnimationContext } from '@/contexts/AnimationContext';
 import { Sparkles, Compass } from 'lucide-react';
 
 // Import new images
-import promiseImage from '@assets/OUR PROMISE_1760527169725.jpg';
-import futureImage from '@assets/OUR FUTURE SECTION_1760527169724.jpg';
+import promiseImage from '@assets/prenup7_1762335182966.jpg';
+import futureImage from '@assets/prenup8_1762335182966.jpg';
 
 // Register GSAP plugin
 gsap.registerPlugin(ScrollTrigger);
