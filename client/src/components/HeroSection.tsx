@@ -76,20 +76,29 @@ const HeroSection = () => {
           
           {/* RSVP Button */}
           <div className={`transition-all duration-700 opacity-100 mt-[10px] mb-[10px] ${animationsEnabled ? 'animate-fade-scale' : ''}`}>
-            <a href="https://rustin-isabel-rsvp.replit.app" target="_blank" rel="noopener noreferrer">
-              <button
-                className="animated-rsvp-btn"
-                aria-label="RSVP to Wedding"
-                data-testid="button-rsvp-hero"
-              >
-                <span></span>
-                <span></span>
-                <span></span>
-                <span></span>
-                <span className="bg-card"></span>
-                <span>RSVP</span>
-              </button>
-            </a>
+            <button
+              onClick={() => {
+                const rsvpSection = document.getElementById('rsvp');
+                if (rsvpSection) {
+                  const navHeight = 64;
+                  const elementTop = rsvpSection.offsetTop - navHeight;
+                  window.scrollTo({
+                    top: Math.max(0, elementTop),
+                    behavior: 'smooth'
+                  });
+                }
+              }}
+              className="animated-rsvp-btn"
+              aria-label="RSVP to Wedding"
+              data-testid="button-rsvp-hero"
+            >
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span className="bg-card"></span>
+              <span>RSVP</span>
+            </button>
           </div>
         </div>
 

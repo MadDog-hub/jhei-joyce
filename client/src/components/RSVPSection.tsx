@@ -44,7 +44,7 @@ const RSVPSection = () => {
                 <Calendar className="w-8 h-8 text-primary" />
               </div>
               <h3 className="text-xl font-display font-semibold mb-2 text-foreground">RSVP Deadline</h3>
-              <p className="text-lg text-muted-foreground">December 08, 2025</p>
+              <p className="text-lg text-muted-foreground">November 12, 2025</p>
             </div>
 
             {/* RSVP Message */}
@@ -53,26 +53,26 @@ const RSVPSection = () => {
                 Your presence would make our day complete
               </p>
               <p className="text-xl font-script italic text-foreground/90 leading-relaxed" data-testid="text-rsvp-details">
-                Please confirm your attendance by clicking the button below. 
+                Please fill out the form below to confirm your attendance. 
                 We're excited to celebrate this special moment with you!
               </p>
             </div>
 
-            {/* RSVP Button */}
-            <a href="https://rustin-isabel-rsvp.replit.app" target="_blank" rel="noopener noreferrer">
-              <button
-                className="animated-rsvp-btn"
-                aria-label="RSVP to Wedding"
-                data-testid="button-rsvp"
+            {/* Google Form Embed */}
+            <div className="w-full flex justify-center mb-8">
+              <iframe 
+                src="https://docs.google.com/forms/d/e/1FAIpQLSc6LkNhRgf37tVp6eXJsd95S0Yie5bP9WcaoL416Y16bHZlLQ/viewform?embedded=true" 
+                width="640" 
+                height="847" 
+                frameBorder="0" 
+                marginHeight={0} 
+                marginWidth={0}
+                className="max-w-full border border-border rounded-lg shadow-lg"
+                title="Wedding RSVP Form"
               >
-                <span></span>
-                <span></span>
-                <span></span>
-                <span></span>
-                <span className="bg-card"></span>
-                <span>RSVP Now</span>
-              </button>
-            </a>
+                Loading…
+              </iframe>
+            </div>
 
             {/* Decorative Elements */}
             <div className="mt-8 flex justify-center items-center space-x-4">
