@@ -1,7 +1,6 @@
 import { motion } from 'framer-motion';
 
-import guestsImage from "@assets/ad9b225f-bb28-4bb2-a530-6a53b54ee90a_1760596619082.png";
-import principalSponsorsImage from "@assets/Gemini_Generated_Image_gv3ykfgv3ykfgv3y_1760596115946.png";
+import attireGuideImage from "@assets/attireguide (1)_1762337075374.png";
 
 const DressCodeSection = () => {
   return (
@@ -25,92 +24,49 @@ const DressCodeSection = () => {
           </h2>
         </motion.div>
 
-        {/* Modern Dress Code Grid */}
-        <div className="grid md:grid-cols-2 gap-8 mb-16">
-          {/* Gentlemen */}
-          <motion.div 
-            className="group"
-            initial={{ opacity: 0, x: -50 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.8, ease: "easeOut", delay: 8.1 }}
-            whileHover={{ scale: 1.02 }}
-          >
-            <div className="bg-card/30 border border-border rounded-xl p-8 shadow-soft hover-elegant transition-all duration-500 h-full relative">
-              <div className="text-center">
-                <motion.div
-                  initial={{ scale: 0.8 }}
-                  animate={{ scale: 1 }}
-                  transition={{ duration: 0.6, delay: 8.3 }}
-                >
-                  <div className="mb-6 relative">
-                    <div className="absolute inset-0 bg-gradient-to-r from-primary/10 to-transparent rounded-2xl"></div>
-                    <h3 className="text-xl font-display font-medium text-foreground mb-4 relative z-10">
-                      GENTLEMEN
-                    </h3>
-                    <div className="inline-block px-4 py-2 bg-primary/10 rounded-full">
-                      <span className="text-sm font-normal text-foreground">FORMAL ATTIRE</span>
-                    </div>
+        {/* Combined Attire Guide Image */}
+        <motion.div 
+          className="mb-16"
+          initial={{ opacity: 0, y: 30 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8, ease: "easeOut", delay: 8.1 }}
+        >
+          <div className="bg-card/30 border border-border rounded-xl p-8 shadow-soft hover-elegant transition-all duration-500 relative">
+            <div className="text-center">
+              <motion.div
+                initial={{ scale: 0.95 }}
+                animate={{ scale: 1 }}
+                transition={{ duration: 0.6, delay: 8.3 }}
+              >
+                <div className="mb-6 relative">
+                  <h3 className="text-xl font-display font-medium text-foreground mb-4">
+                    FORMAL ATTIRE
+                  </h3>
+                  <div className="inline-block px-4 py-2 bg-primary/10 rounded-full">
+                    <span className="text-sm font-normal text-foreground">For Gentlemen & Ladies</span>
                   </div>
-                </motion.div>
-                <motion.img 
-                  src={principalSponsorsImage}
-                  alt="Gentlemen attire guide"
-                  className="w-full max-w-md mx-auto object-contain rounded-2xl shadow-md group-hover:shadow-lg transition-shadow duration-300"
-                  initial={{ opacity: 0, y: 20 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.8, delay: 8.5 }}
-                />
-                <div className="mt-6">
-                  <p className="text-sm text-foreground/80 mb-3 text-center font-semibold">
-                    Suits and Ties or Long Sleeves with Closed Shoes
-                  </p>
                 </div>
+              </motion.div>
+              <motion.img 
+                src={attireGuideImage}
+                alt="Formal attire guide for gentlemen and ladies"
+                className="w-full max-w-4xl mx-auto object-contain rounded-2xl shadow-md hover:shadow-lg transition-shadow duration-300"
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.8, delay: 8.5 }}
+                data-testid="img-attire-guide"
+              />
+              <div className="mt-6 grid md:grid-cols-2 gap-4 max-w-3xl mx-auto">
+                <p className="text-sm text-foreground/80 text-center font-semibold">
+                  Gentlemen: Suits and Ties or Long Sleeves with Closed Shoes
+                </p>
+                <p className="text-sm text-foreground/80 text-center font-semibold">
+                  Ladies: Full Length Dress or Gown with Heels of Choice
+                </p>
               </div>
             </div>
-          </motion.div>
-
-          {/* Ladies */}
-          <motion.div 
-            className="group"
-            initial={{ opacity: 0, x: 50 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.8, ease: "easeOut", delay: 8.4 }}
-            whileHover={{ scale: 1.02 }}
-          >
-            <div className="bg-card/30 border border-border rounded-xl p-8 shadow-soft hover-elegant transition-all duration-500 h-full relative">
-              <div className="text-center">
-                <motion.div
-                  initial={{ scale: 0.8 }}
-                  animate={{ scale: 1 }}
-                  transition={{ duration: 0.6, delay: 8.6 }}
-                >
-                  <div className="mb-6 relative">
-                    <div className="absolute inset-0 bg-gradient-to-l from-primary/10 to-transparent rounded-2xl"></div>
-                    <h3 className="text-xl font-display font-medium text-foreground mb-4 relative z-10">
-                      LADIES
-                    </h3>
-                    <div className="inline-block px-4 py-2 bg-primary/10 rounded-full">
-                      <span className="text-sm font-normal text-foreground">FORMAL ATTIRE</span>
-                    </div>
-                  </div>
-                </motion.div>
-                <motion.img 
-                  src={guestsImage}
-                  alt="Ladies attire guide"
-                  className="w-full max-w-md mx-auto object-contain rounded-2xl shadow-md group-hover:shadow-lg transition-shadow duration-300"
-                  initial={{ opacity: 0, y: 20 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.8, delay: 8.8 }}
-                />
-                <div className="mt-6">
-                  <p className="text-sm text-foreground/80 mb-3 text-center font-semibold">
-                    Full Length Dress or Gown with Heels of Choice
-                  </p>
-                </div>
-              </div>
-            </div>
-          </motion.div>
-        </div>
+          </div>
+        </motion.div>
 
         {/* Color Palette Recommendation */}
         <motion.div
