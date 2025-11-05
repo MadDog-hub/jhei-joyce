@@ -59,24 +59,41 @@ const GiftSection = () => {
 
         {/* Payment Options */}
         <motion.div 
-          className="max-w-md mx-auto mb-12"
+          className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto mb-12"
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, ease: "easeOut", delay: 10.4 }}
         >
-          {/* GCash Payment */}
+          {/* BPI Payment */}
           <div>
             <div className="bg-card/30 border border-border rounded-xl p-8 shadow-soft hover-elegant">
-              <h3 className="text-lg font-display font-semibold text-gold-bright mb-4 text-center">GCash</h3>
+              <h3 className="text-lg font-display font-semibold text-gold-bright mb-4 text-center">BPI</h3>
               <div className="text-center mb-4">
                 <img 
-                  src="https://res.cloudinary.com/dpzxdmqqg/image/upload/v1755332552/532087756_3192844410882952_149850844084049446_n_v5dj7e.jpg"
-                  alt="GCash QR Code"
-                  className="w-64 h-64 mx-auto object-contain"
+                  src="https://res.cloudinary.com/diskgga1j/image/upload/v1762335288/giftSection_1762335182961_zygkaq.jpg"
+                  alt="BPI Payment QR Code"
+                  className="w-full max-w-sm mx-auto object-contain rounded-lg"
                 />
               </div>
-              <p className="text-primary-foreground leading-relaxed text-center">
-                Scan the QR code above to send your generous gift via GCash
+              <p className="text-primary-foreground leading-relaxed text-center text-sm">
+                Scan the QR code or transfer to the account number above
+              </p>
+            </div>
+          </div>
+
+          {/* BDO Payment */}
+          <div>
+            <div className="bg-card/30 border border-border rounded-xl p-8 shadow-soft hover-elegant">
+              <h3 className="text-lg font-display font-semibold text-gold-bright mb-4 text-center">BDO</h3>
+              <div className="text-center mb-4">
+                <img 
+                  src="https://res.cloudinary.com/diskgga1j/image/upload/v1762335288/giftSection2_1762335182962_ipvdj5.jpg"
+                  alt="BDO Payment QR Code"
+                  className="w-full max-w-sm mx-auto object-contain rounded-lg"
+                />
+              </div>
+              <p className="text-primary-foreground leading-relaxed text-center text-sm">
+                Scan the QR code or transfer to the account number above
               </p>
             </div>
           </div>

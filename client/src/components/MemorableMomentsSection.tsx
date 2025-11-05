@@ -4,18 +4,18 @@ import { Dialog, DialogContent, DialogTitle, DialogDescription } from '@/compone
 import { X } from 'lucide-react';
 
 // Prenup photos
-import prenup1 from '@assets/1_1760542653480.jpg';
-import prenup2 from '@assets/2_1760542653481.jpg';
-import prenup3 from '@assets/3_1760542663127.jpg';
-import prenup4 from '@assets/4_1760542663127.jpg';
-import prenup5 from '@assets/5_1760542663127.jpg';
-import prenup6 from '@assets/6_1760542663128.jpg';
-import prenup7 from '@assets/7_1760542663128.jpg';
-import prenup8 from '@assets/8_1760542663129.jpg';
-import prenup9 from '@assets/9_1760542663129.jpg';
-import prenup10 from '@assets/10_1760542663130.jpg';
-import prenup11 from '@assets/11_1760542663130.jpg';
-import prenup12 from '@assets/12_1760542663131.jpg';
+import prenup1 from '@assets/prenup1_1762335182963.jpg';
+import prenup2 from '@assets/prenup2_1762335182963.jpg';
+import prenup3 from '@assets/prenup3_1762335182964.jpg';
+import prenup4 from '@assets/prenup4_1762335182964.jpg';
+import prenup5 from '@assets/prenup5_1762335182965.jpg';
+import prenup6 from '@assets/prenup6_1762335182965.jpg';
+import prenup7 from '@assets/prenup7_1762335182966.jpg';
+import prenup8 from '@assets/prenup8_1762335182966.jpg';
+import prenup9 from '@assets/prenup9_1762335182967.jpg';
+import prenup10 from '@assets/prenup10_1762335182968.jpg';
+import prenup11 from '@assets/prenup11_1762335182969.jpg';
+import prenup12 from '@assets/prenup12_1762335182970.jpg';
 
 const MemorableMomentsSection = () => {
   const [selectedImage, setSelectedImage] = useState<number | null>(null);

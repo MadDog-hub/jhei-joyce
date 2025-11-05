@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion';
-import prenup1 from '@assets/2nd Section 1_1760522459683.jpg';
-import prenup2 from '@assets/2nd Section 2_1760522459683.jpg';
-import prenup3 from '@assets/2nd Section 3_1760522459684.jpg';
+import prenup1 from '@assets/hero-section_1762335182963.jpg';
+import prenup2 from '@assets/prenup4_1762335182964.jpg';
+import prenup3 from '@assets/prenup10_1762335182968.jpg';
 import monogram from '../assets/I&R-monogram.png';
 
 import MONOGRAM_removebg_preview from "@assets/MONOGRAM-removebg-preview.png";

@@ -1,10 +1,10 @@
 import { useAnimationContext } from '@/contexts/AnimationContext';
 
 // Image loop images - Nature wedding photos
-import imageLoop1 from '@assets/3_1760525670925.jpg';
-import imageLoop2 from '@assets/7_1760525677152.jpg';
-import imageLoop3 from '@assets/8_1760525677154.jpg';
-import imageLoop4 from '@assets/11_1760525682408.jpg';
+import imageLoop1 from '@assets/prenup1_1762335182963.jpg';
+import imageLoop2 from '@assets/prenup5_1762335182965.jpg';
+import imageLoop3 from '@assets/prenup9_1762335182967.jpg';
+import imageLoop4 from '@assets/prenup6_1762335182965.jpg';
 
 const ImageLoop = () => {
   const { animationsEnabled } = useAnimationContext();

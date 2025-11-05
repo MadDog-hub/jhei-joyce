@@ -3,8 +3,7 @@ import { MapPin, ExternalLink, Clock } from 'lucide-react';
 import { motion } from 'framer-motion';
 import { useAnimationContext } from '@/contexts/AnimationContext';
 
-import ceremonyImage from "@assets/Church_1760595562685.jpg";
-import receptionImage from "@assets/VENUE_1760595562684.webp";
+import ceremonyImage from "@assets/ceremony and reception_1762335182957.jpg";
 
 const VenueSection = () => {
   const { animationsEnabled } = useAnimationContext();
